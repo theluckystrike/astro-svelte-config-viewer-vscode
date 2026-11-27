@@ -1,0 +1,338 @@
+{
+  "name": "zovo-astro-svelte-config-viewer",
+  "displayName": "Astro & Svelte Config Viewer",
+  "description": "Inspect astro.config.*, svelte.config.* and nuxt.config.* offline in VS Code: adapters, output targets, integrations, Vite plugins, SSR settings and static security findings without running Node or framework CLIs.",
+  "version": "0.1.0",
+  "publisher": "zovo",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0F172A",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/astro-svelte-config-viewer-vscode"
+  },
+  "bugs": {
+    "url": "https://github.com/theluckystrike/astro-svelte-config-viewer-vscode/issues"
+  },
+  "homepage": "https://github.com/theluckystrike/astro-svelte-config-viewer-vscode#readme",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "astro",
+    "svelte",
+    "sveltekit",
+    "nuxt",
+    "vite",
+    "ssr",
+    "config",
+    "viewer"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onUri",
+    "onCustomEditor:zovo-astroview.viewer"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  },
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "zovo-astroview.viewer",
+        "displayName": "Astro & Svelte Config Viewer",
+        "selector": [
+          {
+            "filenamePattern": "astro.config.mjs"
+          },
+          {
+            "filenamePattern": "astro.config.ts"
+          },
+          {
+            "filenamePattern": "astro.config.js"
+          },
+          {
+            "filenamePattern": "astro.config.cjs"
+          },
+          {
+            "filenamePattern": "svelte.config.js"
+          },
+          {
+            "filenamePattern": "svelte.config.mjs"
+          },
+          {
+            "filenamePattern": "svelte.config.ts"
+          },
+          {
+            "filenamePattern": "nuxt.config.ts"
+          },
+          {
+            "filenamePattern": "nuxt.config.js"
+          },
+          {
+            "filenamePattern": "nuxt.config.mjs"
+          }
+        ],
+        "priority": "default"
+      }
+    ],
+    "commands": [
+      {
+        "command": "zovoAstroview.openWith",
+        "title": "Open in Astro & Svelte Config Viewer",
+        "category": "Astro & Svelte Config Viewer",
+        "icon": "$(rocket)"
+      },
+      {
+        "command": "zovoAstroview.openSample",
+        "title": "Open the Sample Astro Config",
+        "category": "Astro & Svelte Config Viewer"
+      },
+      {
+        "command": "zovoAstroview.openWalkthrough",
+        "title": "Get Started",
+        "category": "Astro & Svelte Config Viewer"
+      },
+      {
+        "command": "zovoAstroview.moreViewers",
+        "title": "More free tools by Zovo",
+        "category": "Astro & Svelte Config Viewer"
+      },
+      {
+        "command": "zovoAstroview.supportDeveloper",
+        "title": "Support the developer",
+        "category": "Astro & Svelte Config Viewer"
+      },
+      {
+        "command": "zovoAstroview.auditAstroSvelteConfig",
+        "title": "Audit Astro & Svelte config security (Pro, 1 free try)",
+        "category": "Astro & Svelte Config Viewer"
+      },
+      {
+        "command": "zovoAstroview.diffAstroSvelteConfigs",
+        "title": "Compare two framework configs (Pro, 1 free try)",
+        "category": "Astro & Svelte Config Viewer"
+      },
+      {
+        "command": "zovoAstroview.exportAstroSvelteInventory",
+        "title": "Export framework config inventory (Pro, 1 free try)",
+        "category": "Astro & Svelte Config Viewer"
+      },
+      {
+        "command": "zovoAstroview.zovoPro.auditAstroSvelteConfig",
+        "title": "Zovo Pro: Audit Astro & Svelte config security"
+      },
+      {
+        "command": "zovoAstroview.zovoPro.diffAstroSvelteConfigs",
+        "title": "Zovo Pro: Compare two framework configs"
+      },
+      {
+        "command": "zovoAstroview.zovoPro.exportAstroSvelteInventory",
+        "title": "Zovo Pro: Export framework config inventory"
+      },
+      {
+        "command": "zovoAstroview.zovoTitle.auditAstroSvelteConfig",
+        "title": "Zovo Pro: Audit Astro & Svelte config security"
+      },
+      {
+        "command": "zovoAstroview.zovoTitle.diffAstroSvelteConfigs",
+        "title": "Zovo Pro: Compare two framework configs"
+      },
+      {
+        "command": "zovoAstroview.zovoTitle.exportAstroSvelteInventory",
+        "title": "Zovo Pro: Export framework config inventory"
+      },
+      {
+        "command": "zovoAstroview.getPro",
+        "title": "Get Zovo Pro (USD 19 once, all Zovo extensions)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoAstroview.payWithPayPal",
+        "title": "Pay for Zovo Pro with PayPal (USD 19, team of 5 USD 59)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoAstroview.unlockWithSponsors",
+        "title": "I already paid: activate with GitHub Sponsors",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoAstroview.enterLicenseKey",
+        "title": "Enter Zovo Pro license key",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoAstroview.removeLicense",
+        "title": "Remove Zovo Pro from this editor",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoAstroview.payByCard",
+        "title": "Pay for Zovo Pro by card (USD 19)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoAstroview.enterKey",
+        "title": "Enter a key",
+        "category": "Zovo Pro"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "zovoAstroview.zovoTitle.auditAstroSvelteConfig",
+          "when": "activeCustomEditorId == 'zovo-astroview.viewer' && config.zovoAstroview.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoAstroview.zovoTitle.diffAstroSvelteConfigs",
+          "when": "activeCustomEditorId == 'zovo-astroview.viewer' && config.zovoAstroview.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoAstroview.zovoTitle.exportAstroSvelteInventory",
+          "when": "activeCustomEditorId == 'zovo-astroview.viewer' && config.zovoAstroview.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "explorer/context": [
+        {
+          "command": "zovoAstroview.openWith",
+          "when": "resourceFilename =~ /^(astro|svelte|nuxt)\\.config\\.(mjs|cjs|js|ts)$/i && !explorerResourceIsFolder",
+          "group": "navigation@9"
+        },
+        {
+          "command": "zovoAstroview.zovoPro.auditAstroSvelteConfig",
+          "when": "resourceFilename =~ /^(astro|svelte|nuxt)\\.config\\.(mjs|cjs|js|ts)$/i && !explorerResourceIsFolder && config.zovoAstroview.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoAstroview.zovoPro.diffAstroSvelteConfigs",
+          "when": "resourceFilename =~ /^(astro|svelte|nuxt)\\.config\\.(mjs|cjs|js|ts)$/i && !explorerResourceIsFolder && config.zovoAstroview.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoAstroview.zovoPro.exportAstroSvelteInventory",
+          "when": "resourceFilename =~ /^(astro|svelte|nuxt)\\.config\\.(mjs|cjs|js|ts)$/i && !explorerResourceIsFolder && config.zovoAstroview.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "zovoAstroview.auditAstroSvelteConfig",
+          "when": "config.zovoAstroview.showProTools"
+        },
+        {
+          "command": "zovoAstroview.diffAstroSvelteConfigs",
+          "when": "config.zovoAstroview.showProTools"
+        },
+        {
+          "command": "zovoAstroview.exportAstroSvelteInventory",
+          "when": "config.zovoAstroview.showProTools"
+        },
+        {
+          "command": "zovoAstroview.zovoPro.auditAstroSvelteConfig",
+          "when": "false"
+        },
+        {
+          "command": "zovoAstroview.zovoPro.diffAstroSvelteConfigs",
+          "when": "false"
+        },
+        {
+          "command": "zovoAstroview.zovoPro.exportAstroSvelteInventory",
+          "when": "false"
+        },
+        {
+          "command": "zovoAstroview.zovoTitle.auditAstroSvelteConfig",
+          "when": "false"
+        },
+        {
+          "command": "zovoAstroview.zovoTitle.diffAstroSvelteConfigs",
+          "when": "false"
+        },
+        {
+          "command": "zovoAstroview.zovoTitle.exportAstroSvelteInventory",
+          "when": "false"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Astro & Svelte Config Viewer",
+      "properties": {
+        "zovoAstroview.maxFileMB": {
+          "type": "number",
+          "default": 16,
+          "minimum": 1,
+          "maximum": 128,
+          "description": "Framework config files up to this size open in Astro & Svelte Config Viewer."
+        },
+        "zovoAstroview.pageSize": {
+          "type": "number",
+          "default": 100,
+          "minimum": 20,
+          "maximum": 500,
+          "description": "Parsed adapters, integrations and security settings shown on one page."
+        },
+        "zovoAstroview.showProTools": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the Zovo Pro tools (security audit, config diff and inventory export) in the Command Palette, the Explorer menu, the editor title menu and the viewer toolbar. Everything free stays visible."
+        },
+        "zovoAstroview.askForRating": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask once for a store rating after 3 framework configs open without an error across 2 days. Choosing No thanks never asks again. Nothing is sent anywhere."
+        },
+        "zovoAstroview.showSupportLinks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the small Rate, More free tools and Zovo Pro links at the bottom of the viewer. Nothing is sent anywhere."
+        },
+        "zovo.astroview.trial.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the 7-day Zovo Pro trial button in the Pro panel."
+        }
+      }
+    },
+    "walkthroughs": [
+      {
+        "id": "zovoAstroview.start",
+        "title": "Get started with Astro & Svelte Config Viewer",
+        "description": "Inspect astro.config.*, svelte.config.* and nuxt.config.* offline in VS Code.",
+        "steps": [
+          {
+            "id": "open",
+            "title": "Open an Astro, SvelteKit or Nuxt config",
+            "description": "Click any astro.config.*, svelte.config.* or nuxt.config.* file in the Explorer, or run Open in Astro & Svelte Config Viewer.\n[Open the sample Astro config](command:zovoAstroview.openSample)",
+            "media": {
+              "image": "images/screenshot.png",
+              "altText": "An astro.config.mjs file open in the viewer showing adapter target, integrations, build settings and static security findings."
+            },
+            "completionEvents": [
+              "onCommand:zovoAstroview.openSample"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node scripts/test.js",
+    "package": "npx -y @vscode/vsce@3 package --no-dependencies"
+  },
+  "sponsor": {
+    "url": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=679878"
+  }
+}
